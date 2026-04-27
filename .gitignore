@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / local tooling
+.qwen/
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserdatad
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Dependency / archive outputs
+Carthage/Build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# App-specific generated files
+ClearStudy/DerivedData/
